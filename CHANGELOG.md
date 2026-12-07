@@ -14,7 +14,19 @@ The changelog is applicable from version `1.0.0` onwards.
 
 ### Changed
 
-[Commits](https://github.com/brightsparklabs/nifi-provenance-reporting-bundle/compare/3.0.0...)
+[Commits](https://github.com/brightsparklabs/nifi-provenance-reporting-bundle/compare/3.0.1...)
+
+## [3.0.1] - 2026-10-15
+
+### Added
+
+### Fixed
+
+- APED-215: Resolve publishing errors by downgrading Gradle Baseline plugin to 6.0.0 and Java to 21.
+
+### Changed
+
+[Commits](https://github.com/brightsparklabs/nifi-provenance-reporting-bundle/compare/3.0.0...3.0.1)
 
 ## [3.0.0] - 2026-09-30
 
