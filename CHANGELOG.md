@@ -14,6 +14,9 @@ The changelog is applicable from version `1.0.0` onwards.
 
 ### Changed
 
+- APED-229: Dependency patching.
+- APED-229: Bumped Java version from 21 to 25.
+
 [Commits](https://github.com/brightsparklabs/nifi-provenance-reporting-bundle/compare/3.0.1...)
 
 ## [3.0.1] - 2026-10-15
