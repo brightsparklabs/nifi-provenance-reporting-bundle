@@ -14,11 +14,17 @@ The changelog is applicable from version `1.0.0` onwards.
 
 ### Changed
 
+[Commits](https://github.com/brightsparklabs/nifi-provenance-reporting-bundle/compare/3.1.0...)
+
+## [3.1.0] - 2026-12-17
+
+### Changed
+
 - APED-214: Fix dependency clash preventing automated release publishing.
 - APED-229: Dependency patching.
 - APED-229: Bumped Java version from 21 to 25.
 
-[Commits](https://github.com/brightsparklabs/nifi-provenance-reporting-bundle/compare/3.0.1...)
+[Commits](https://github.com/brightsparklabs/nifi-provenance-reporting-bundle/compare/3.0.1...3.1.0)
 
 ## [3.0.1] - 2026-10-15
 
