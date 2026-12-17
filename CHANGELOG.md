@@ -14,6 +14,7 @@ The changelog is applicable from version `1.0.0` onwards.
 
 ### Changed
 
+- APED-214: Fix dependency clash preventing automated release publishing.
 - APED-229: Dependency patching.
 - APED-229: Bumped Java version from 21 to 25.
 
